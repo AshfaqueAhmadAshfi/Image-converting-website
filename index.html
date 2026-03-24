@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Image Convert Pro - Free online image converter. Convert HEIC, JPG, PNG, WebP, AVIF, TIFF, BMP, GIF, RAW formats. Extract text from images (OCR), export to Word & Excel.">
+    <meta name="keywords"
+        content="image converter, HEIC to JPG, PNG to WebP, image to text, OCR, image to word, image to excel, free converter">
+    <title>Image Convert Pro | Free Online Image Converter</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    <div class="floating-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <div class="logo-icon">
+                    <i data-lucide="image" class="logo-lucide"></i>
+                </div>
+                <span class="logo-text">Image<span class="logo-highlight">Convert</span> Pro</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#converter" class="nav-link active" data-section="converter">
+                    <i data-lucide="repeat" style="width:16px;height:16px"></i>
+                    Converter
+                </a>
+                <a href="#ocr" class="nav-link" data-section="ocr">
+                    <i data-lucide="scan-text" style="width:16px;height:16px"></i>
+                    Image to Text
+                </a>
+                <a href="#word" class="nav-link" data-section="word">
+                    <i data-lucide="file-text" style="width:16px;height:16px"></i>
+                    Image to Word
+                </a>
+                <a href="#excel" class="nav-link" data-section="excel">
+                    <i data-lucide="table" style="width:16px;height:16px"></i>
+                    Image to Excel
+                </a>
+                <a href="#about" class="nav-link" data-section="about">
+                    <i data-lucide="user" style="width:16px;height:16px"></i>
+                    About
+                </a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="zap" style="width:14px;height:14px"></i>
+                Free & Unlimited — No Signup Required
+            </div>
+            <h1 class="hero-title">
+                Convert Images
+                <span class="gradient-text">Instantly</span>
+            </h1>
+            <p class="hero-description">
+                The most powerful free image converter. Support for <strong>HEIC, JPG, PNG, WebP, AVIF, TIFF, BMP, GIF,
+                    RAW, PSD, SVG</strong> formats. Plus <strong>OCR text extraction</strong>, Word & Excel export.
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Formats</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Free</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100MB</span>
+                    <span class="stat-label">Max Size</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#converter" class="btn btn-primary btn-lg">
+                    <i data-lucide="arrow-down" style="width:20px;height:20px"></i>
+                    Start Converting
+                </a>
+                <a href="#about" class="btn btn-ghost btn-lg">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="format-carousel">
+                <div class="format-ring">
+                    <div class="format-badge fb-heic">HEIC</div>
+                    <div class="format-badge fb-jpg">JPG</div>
+                    <div class="format-badge fb-png">PNG</div>
+                    <div class="format-badge fb-webp">WebP</div>
+                    <div class="format-badge fb-avif">AVIF</div>
+                    <div class="format-badge fb-tiff">TIFF</div>
+                    <div class="format-badge fb-bmp">BMP</div>
+                    <div class="format-badge fb-gif">GIF</div>
+                    <div class="format-badge fb-psd">PSD</div>
+                    <div class="format-badge fb-ico">ICO</div>
+                    <div class="format-badge fb-raw">RAW</div>
+                    <div class="format-badge fb-svg">SVG</div>
+                </div>
+                <div class="center-icon">
+                    <i data-lucide="arrow-right-left" style="width:40px;height:40px"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Image Converter Section -->
+        <section class="section" id="converter">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i data-lucide="repeat" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Image Format Converter</h2>
+                    <p class="section-subtitle">Convert between all popular image formats with quality control</p>
+                </div>
+
+                <!-- Quick Conversion Cards -->
+                <div class="quick-convert-grid">
+                    <button class="quick-card" data-from="heic" data-to="jpg" id="qc-heic-jpg">
+                        <div class="qc-formats">
+                            <span class="qc-from">HEIC</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">JPG</span>
+                        </div>
+                        <span class="qc-label">Most Popular</span>
+                    </button>
+                    <button class="quick-card" data-from="png" data-to="jpg" id="qc-png-jpg">
+                        <div class="qc-formats">
+                            <span class="qc-from">PNG</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">JPG</span>
+                        </div>
+                        <span class="qc-label">Reduce Size</span>
+                    </button>
+                    <button class="quick-card" data-from="webp" data-to="png" id="qc-webp-png">
+                        <div class="qc-formats">
+                            <span class="qc-from">WebP</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">PNG</span>
+                        </div>
+                        <span class="qc-label">High Quality</span>
+                    </button>
+                    <button class="quick-card" data-from="jpg" data-to="webp" id="qc-jpg-webp">
+                        <div class="qc-formats">
+                            <span class="qc-from">JPG</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">WebP</span>
+                        </div>
+                        <span class="qc-label">Web Optimize</span>
+                    </button>
+                    <button class="quick-card" data-from="heic" data-to="png" id="qc-heic-png">
+                        <div class="qc-formats">
+                            <span class="qc-from">HEIC</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">PNG</span>
+                        </div>
+                        <span class="qc-label">Transparent</span>
+                    </button>
+                    <button class="quick-card" data-from="png" data-to="webp" id="qc-png-webp">
+                        <div class="qc-formats">
+                            <span class="qc-from">PNG</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">WebP</span>
+                        </div>
+                        <span class="qc-label">30-50% Smaller</span>
+                    </button>
+                    <button class="quick-card" data-from="psd" data-to="jpg" id="qc-psd-jpg">
+                        <div class="qc-formats">
+                            <span class="qc-from">PSD</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">JPG</span>
+                        </div>
+                        <span class="qc-label">Photoshop</span>
+                    </button>
+                    <button class="quick-card" data-from="psd" data-to="png" id="qc-psd-png">
+                        <div class="qc-formats">
+                            <span class="qc-from">PSD</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">PNG</span>
+                        </div>
+                        <span class="qc-label">Transparent</span>
+                    </button>
+                    <button class="quick-card" data-from="jpg" data-to="svg" id="qc-jpg-svg">
+                        <div class="qc-formats">
+                            <span class="qc-from">JPG</span>
+                            <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                            <span class="qc-to">SVG</span>
+                        </div>
+                        <span class="qc-label">Vector/AI</span>
+                    </button>
+                </div>
+
+                <!-- Upload Area -->
+                <div class="converter-panel">
+                    <div class="upload-zone" id="upload-zone-convert">
+                        <div class="upload-icon-wrapper">
+                            <i data-lucide="upload-cloud" style="width:56px;height:56px" class="upload-icon"></i>
+                        </div>
+                        <h3 class="upload-title">Drop your images here</h3>
+                        <p class="upload-hint">or click to browse • Supports JPG, PNG, WebP, HEIC, TIFF, BMP, GIF, RAW,
+                            PSD &
+                            more</p>
+                        <p class="upload-limit">Max file size: 50MB • Multiple files supported</p>
+                        <input type="file" id="file-input-convert"
+                            accept="image/*,.heic,.heif,.cr2,.nef,.arw,.dng,.orf,.rw2,.pef,.srw,.avif,.webp,.psd"
+                            multiple hidden>
+                    </div>
+
+                    <!-- File Preview -->
+                    <div class="file-preview-area" id="file-preview-convert" style="display:none;">
+                        <div class="preview-header">
+                            <h3><i data-lucide="images" style="width:20px;height:20px"></i> Selected Files</h3>
+                            <button class="btn btn-ghost btn-sm" id="clear-files-convert">
+                                <i data-lucide="x" style="width:16px;height:16px"></i> Clear All
+                            </button>
+                        </div>
+                        <div class="preview-grid" id="preview-grid-convert"></div>
+                    </div>
+
+                    <!-- Conversion Options -->
+                    <div class="options-panel" id="options-panel-convert" style="display:none;">
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="file-type" style="width:16px;height:16px"></i>
+                                    Output Format
+                                </label>
+                                <div class="format-selector" id="format-selector">
+                                    <button class="format-btn active" data-format="jpg">JPG</button>
+                                    <button class="format-btn" data-format="png">PNG</button>
+                                    <button class="format-btn" data-format="webp">WebP</button>
+                                    <button class="format-btn" data-format="avif">AVIF</button>
+                                    <button class="format-btn" data-format="bmp">BMP</button>
+                                    <button class="format-btn" data-format="gif">GIF</button>
+                                    <button class="format-btn" data-format="tiff">TIFF</button>
+                                    <button class="format-btn" data-format="ico">ICO</button>
+                                    <button class="format-btn" data-format="svg">SVG</button>
+                                </div>
+                            </div>
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="gauge" style="width:16px;height:16px"></i>
+                                    Quality
+                                </label>
+                                <div class="quality-selector" id="quality-selector">
+                                    <button class="quality-btn" data-quality="low">Low</button>
+                                    <button class="quality-btn" data-quality="medium">Medium</button>
+                                    <button class="quality-btn active" data-quality="high">High</button>
+                                    <button class="quality-btn" data-quality="max">Max</button>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-lg btn-full" id="convert-btn">
+                            <i data-lucide="wand-2" style="width:20px;height:20px"></i>
+                            Convert Now
+                        </button>
+                    </div>
+
+                    <!-- Progress -->
+                    <div class="progress-panel" id="progress-convert" style="display:none;">
+                        <div class="progress-spinner">
+                            <div class="spinner"></div>
+                        </div>
+                        <p class="progress-text" id="progress-text-convert">Converting your images...</p>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" id="progress-bar-convert"></div>
+                        </div>
+                    </div>
+
+                    <!-- Result -->
+                    <div class="result-panel" id="result-convert" style="display:none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OCR Section -->
+        <section class="section section-alt" id="ocr">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon section-icon-blue">
+                        <i data-lucide="scan-text" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Image to Text (OCR)</h2>
+                    <p class="section-subtitle">Extract text from any image with powerful OCR technology</p>
+                </div>
+
+                <div class="converter-panel">
+                    <div class="upload-zone" id="upload-zone-ocr">
+                        <div class="upload-icon-wrapper upload-icon-blue">
+                            <i data-lucide="scan-text" style="width:56px;height:56px" class="upload-icon"></i>
+                        </div>
+                        <h3 class="upload-title">Upload image for text extraction</h3>
+                        <p class="upload-hint">Supports screenshots, documents, handwritten text & more</p>
+                        <input type="file" id="file-input-ocr" accept="image/*,.heic,.heif" hidden>
+                    </div>
+
+                    <div class="file-preview-area" id="file-preview-ocr" style="display:none;">
+                        <div class="preview-header">
+                            <h3><i data-lucide="image" style="width:20px;height:20px"></i> Selected Image</h3>
+                            <button class="btn btn-ghost btn-sm" id="clear-files-ocr">
+                                <i data-lucide="x" style="width:16px;height:16px"></i> Clear
+                            </button>
+                        </div>
+                        <div class="preview-grid" id="preview-grid-ocr"></div>
+                    </div>
+
+                    <div class="options-panel" id="options-panel-ocr" style="display:none;">
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="languages" style="width:16px;height:16px"></i>
+                                    Language
+                                </label>
+                                <select class="select-input" id="ocr-language">
+                                    <option value="eng">English</option>
+                                    <option value="ben">Bengali (বাংলা)</option>
+                                    <option value="hin">Hindi (हिन्दी)</option>
+                                    <option value="ara">Arabic (العربية)</option>
+                                    <option value="chi_sim">Chinese (简体)</option>
+                                    <option value="jpn">Japanese (日本語)</option>
+                                    <option value="kor">Korean (한국어)</option>
+                                    <option value="spa">Spanish</option>
+                                    <option value="fra">French</option>
+                                    <option value="deu">German</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn btn-blue btn-lg btn-full" id="ocr-btn">
+                            <i data-lucide="scan-text" style="width:20px;height:20px"></i>
+                            Extract Text
+                        </button>
+                    </div>
+
+                    <div class="progress-panel" id="progress-ocr" style="display:none;">
+                        <div class="progress-spinner">
+                            <div class="spinner spinner-blue"></div>
+                        </div>
+                        <p class="progress-text">Extracting text from image...</p>
+                    </div>
+
+                    <div class="result-panel" id="result-ocr" style="display:none;">
+                        <div class="result-header">
+                            <h3><i data-lucide="check-circle" style="width:20px;height:20px"></i> Text Extracted</h3>
+                            <div class="result-actions">
+                                <button class="btn btn-ghost btn-sm" id="copy-text-btn">
+                                    <i data-lucide="copy" style="width:16px;height:16px"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+                        <div class="ocr-stats" id="ocr-stats"></div>
+                        <textarea class="ocr-textarea" id="ocr-output" readonly></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Word Export Section -->
+        <section class="section" id="word">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon section-icon-purple">
+                        <i data-lucide="file-text" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Image to Word Document</h2>
+                    <p class="section-subtitle">Extract text from images and export to a professional Word document</p>
+                </div>
+
+                <div class="converter-panel">
+                    <div class="upload-zone" id="upload-zone-word">
+                        <div class="upload-icon-wrapper upload-icon-purple">
+                            <i data-lucide="file-text" style="width:56px;height:56px" class="upload-icon"></i>
+                        </div>
+                        <h3 class="upload-title">Upload image to create Word document</h3>
+                        <p class="upload-hint">Text will be extracted and formatted into a .docx file</p>
+                        <input type="file" id="file-input-word" accept="image/*,.heic,.heif" hidden>
+                    </div>
+
+                    <div class="file-preview-area" id="file-preview-word" style="display:none;">
+                        <div class="preview-header">
+                            <h3><i data-lucide="image" style="width:20px;height:20px"></i> Selected Image</h3>
+                            <button class="btn btn-ghost btn-sm" id="clear-files-word">
+                                <i data-lucide="x" style="width:16px;height:16px"></i> Clear
+                            </button>
+                        </div>
+                        <div class="preview-grid" id="preview-grid-word"></div>
+                    </div>
+
+                    <div class="options-panel" id="options-panel-word" style="display:none;">
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="languages" style="width:16px;height:16px"></i>
+                                    Language
+                                </label>
+                                <select class="select-input" id="word-language">
+                                    <option value="eng">English</option>
+                                    <option value="ben">Bengali (বাংলা)</option>
+                                    <option value="hin">Hindi (हिन्दी)</option>
+                                    <option value="ara">Arabic (العربية)</option>
+                                    <option value="chi_sim">Chinese (简体)</option>
+                                    <option value="jpn">Japanese (日本語)</option>
+                                    <option value="kor">Korean (한국어)</option>
+                                </select>
+                            </div>
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="image" style="width:16px;height:16px"></i>
+                                    Include Image
+                                </label>
+                                <div class="toggle-wrapper">
+                                    <input type="checkbox" id="include-image-word" checked>
+                                    <label for="include-image-word" class="toggle-label">Add original image to
+                                        document</label>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-purple btn-lg btn-full" id="word-btn">
+                            <i data-lucide="file-text" style="width:20px;height:20px"></i>
+                            Create Word Document
+                        </button>
+                    </div>
+
+                    <div class="progress-panel" id="progress-word" style="display:none;">
+                        <div class="progress-spinner">
+                            <div class="spinner spinner-purple"></div>
+                        </div>
+                        <p class="progress-text">Creating Word document...</p>
+                    </div>
+
+                    <div class="result-panel" id="result-word" style="display:none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Excel Export Section -->
+        <section class="section section-alt" id="excel">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon section-icon-green">
+                        <i data-lucide="table" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Image to Excel Table</h2>
+                    <p class="section-subtitle">Extract table data from images and export to a formatted Excel
+                        spreadsheet</p>
+                </div>
+
+                <div class="converter-panel">
+                    <div class="upload-zone" id="upload-zone-excel">
+                        <div class="upload-icon-wrapper upload-icon-green">
+                            <i data-lucide="table" style="width:56px;height:56px" class="upload-icon"></i>
+                        </div>
+                        <h3 class="upload-title">Upload image containing table data</h3>
+                        <p class="upload-hint">Best results with clean, aligned text and tables</p>
+                        <input type="file" id="file-input-excel" accept="image/*,.heic,.heif" hidden>
+                    </div>
+
+                    <div class="file-preview-area" id="file-preview-excel" style="display:none;">
+                        <div class="preview-header">
+                            <h3><i data-lucide="image" style="width:20px;height:20px"></i> Selected Image</h3>
+                            <button class="btn btn-ghost btn-sm" id="clear-files-excel">
+                                <i data-lucide="x" style="width:16px;height:16px"></i> Clear
+                            </button>
+                        </div>
+                        <div class="preview-grid" id="preview-grid-excel"></div>
+                    </div>
+
+                    <div class="options-panel" id="options-panel-excel" style="display:none;">
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">
+                                    <i data-lucide="languages" style="width:16px;height:16px"></i>
+                                    Language
+                                </label>
+                                <select class="select-input" id="excel-language">
+                                    <option value="eng">English</option>
+                                    <option value="ben">Bengali (বাংলা)</option>
+                                    <option value="hin">Hindi (हिन्दी)</option>
+                                    <option value="ara">Arabic (العربية)</option>
+                                    <option value="chi_sim">Chinese (简体)</option>
+                                    <option value="jpn">Japanese (日本語)</option>
+                                    <option value="kor">Korean (한국어)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn btn-green btn-lg btn-full" id="excel-btn">
+                            <i data-lucide="table" style="width:20px;height:20px"></i>
+                            Create Excel File
+                        </button>
+                    </div>
+
+                    <div class="progress-panel" id="progress-excel" style="display:none;">
+                        <div class="progress-spinner">
+                            <div class="spinner spinner-green"></div>
+                        </div>
+                        <p class="progress-text">Creating Excel spreadsheet...</p>
+                    </div>
+
+                    <div class="result-panel" id="result-excel" style="display:none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section" id="features">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon section-icon-amber">
+                        <i data-lucide="sparkles" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Why Choose Image Convert Pro?</h2>
+                    <p class="section-subtitle">The most powerful free image converter — built for everyone</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon fi-1">
+                            <i data-lucide="shield-check" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>100% Free & Secure</h3>
+                        <p>No signup, no watermarks, no limits. Your images are processed locally.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon fi-2">
+                            <i data-lucide="zap" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>Lightning Fast</h3>
+                        <p>Blazing fast conversion powered by Python backend with hardware acceleration.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon fi-3">
+                            <i data-lucide="layers" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>Batch Processing</h3>
+                        <p>Convert multiple images at once. Upload a batch and download a zip file.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon fi-4">
+                            <i data-lucide="scan-text" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>Smart OCR</h3>
+                        <p>Extract text from images with support for 10+ languages including Bengali.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon fi-5">
+                            <i data-lucide="file-text" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>Word & Excel Export</h3>
+                        <p>Export extracted text to professionally formatted Word documents and Excel sheets.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon fi-6">
+                            <i data-lucide="smartphone" style="width:28px;height:28px"></i>
+                        </div>
+                        <h3>Mobile Friendly</h3>
+                        <p>Works perfectly on any device — phone, tablet, or desktop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Supported Formats -->
+        <section class="section section-alt" id="formats">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i data-lucide="file-image" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">Supported Formats</h2>
+                    <p class="section-subtitle">Convert between all major image formats</p>
+                </div>
+                <div class="formats-showcase">
+                    <div class="format-item">
+                        <div class="format-icon-large fi-jpg">JPG</div>
+                        <span>JPEG</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-png">PNG</div>
+                        <span>PNG</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-webp">WebP</div>
+                        <span>WebP</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-heic">HEIC</div>
+                        <span>HEIC/HEIF</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-avif">AVIF</div>
+                        <span>AVIF</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-tiff">TIFF</div>
+                        <span>TIFF</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-bmp">BMP</div>
+                        <span>BMP</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-gif">GIF</div>
+                        <span>GIF</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-ico">ICO</div>
+                        <span>ICO</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-raw">RAW</div>
+                        <span>CR2/NEF/ARW</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-psd">PSD</div>
+                        <span>Photoshop</span>
+                    </div>
+                    <div class="format-item">
+                        <div class="format-icon-large fi-svg">SVG</div>
+                        <span>Vector/AI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-icon section-icon-rose">
+                        <i data-lucide="user" style="width:28px;height:28px"></i>
+                    </div>
+                    <h2 class="section-title">About Developer</h2>
+                    <p class="section-subtitle">Built with ❤️ for the community</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-avatar">
+                        <div class="avatar-ring">
+                            <img src="profile.jpg" alt="Ashfaque Ahmad Ashfi" class="avatar-photo">
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <h3 class="about-name">Ashfaque Ahmad Ashfi</h3>
+                        <p class="about-role">Full Stack Developer</p>
+                        <div class="about-details">
+                            <div class="about-detail">
+                                <i data-lucide="phone" style="width:18px;height:18px"></i>
+                                <span>+880 1531-817299</span>
+                            </div>
+                            <div class="about-detail">
+                                <i data-lucide="mail" style="width:18px;height:18px"></i>
+                                <span>ashfaqueahmad.ashfi@gmail.com</span>
+                            </div>
+                            <div class="about-detail">
+                                <i data-lucide="map-pin" style="width:18px;height:18px"></i>
+                                <span>Bangladesh 🇧🇩</span>
+                            </div>
+                        </div>
+                        <p class="about-bio">
+                            Passionate developer building free tools for everyone. Image Convert Pro is designed
+                            to be the best free image converter — fast, secure, and packed with features.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i data-lucide="image" style="width:24px;height:24px"></i>
+                        <span>Image<span class="logo-highlight">Convert</span> Pro</span>
+                    </div>
+                    <p class="footer-desc">The most powerful free online image converter. Convert, extract text, and
+                        export to Word & Excel.</p>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Quick Links</h4>
+                    <a href="#converter">Image Converter</a>
+                    <a href="#ocr">Image to Text</a>
+                    <a href="#word">Image to Word</a>
+                    <a href="#excel">Image to Excel</a>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Formats</h4>
+                    <a href="#converter">HEIC to JPG</a>
+                    <a href="#converter">PNG to WebP</a>
+                    <a href="#converter">WebP to PNG</a>
+                    <a href="#converter">JPG to WebP</a>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Contact</h4>
+                    <a href="#about">About Developer</a>
+                    <a href="tel:+8801531817299">📞 +880 1531-817299</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Image Convert Pro. Made with ❤️ by <strong>Ashfaque Ahmad Ashfi</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i data-lucide="chevron-up" style="width:24px;height:24px"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
